@@ -37,9 +37,9 @@ export function MpcTechnologySection() {
                       "Even if you lose a device, you can still access your crypto from your other connected devices",
                   },
                   {
-                    title: "Extra Approval Required",
+                    title: "Completely offline",
                     description:
-                      "Every transaction needs approval from multiple devices, making unauthorized transfers nearly impossible",
+                      "No internet connection required, with end-to-end encryption",
                   },
                   {
                     title: "Easy Recovery",
@@ -66,11 +66,11 @@ export function MpcTechnologySection() {
 
             <div className="relative scroll-animate">
               <div
-                className="bg-[#121212] rounded-3xl p-8 shadow-lg border border-[#2A2A2A] parallax-element"
+                className="bg-[#121212] rounded-3xl shadow-lg border border-[#2A2A2A] parallax-element overflow-hidden"
                 data-speed="0.03"
               >
                 <Image
-                  src="/images/mpc-diagram.png"
+                  src="/images/key-placeholder.png"
                   alt="MPC Technology Diagram"
                   width={600}
                   height={600}

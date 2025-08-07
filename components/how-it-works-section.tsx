@@ -42,12 +42,12 @@ export function HowItWorksSection() {
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">{step.title}</h3>
                 <p className="text-gray-400 mb-6">{step.description}</p>
-                <div className="bg-[#121212] rounded-2xl p-6 h-32 flex items-center justify-center border border-[#2A2A2A] card-hover">
+                <div className="bg-[#121212] rounded-2xl p-6 h-80 flex items-center justify-center border border-[#2A2A2A] card-hover">
                   <Image
                     src={step.image || "/placeholder.svg"}
                     alt={`Step ${step.step}`}
-                    width={100}
-                    height={80}
+                    width={256}
+                    height={256}
                     className="object-contain"
                   />
                 </div>

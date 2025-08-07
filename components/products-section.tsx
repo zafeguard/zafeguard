@@ -48,9 +48,9 @@ export function ProductsSection({ onOpenDownloadModal }: ProductsSectionProps) {
                     </li>
                   ))}
                 </ul>
-                <div className="bg-[#121212] rounded-2xl p-6 mb-6 border border-[#2A2A2A]">
+                <div className="rounded-2xl p-6 mb-6 overflow-hidden">
                   <Image
-                    src="/images/wallet-preview.png"
+                    src="/images/wallet-app-preview.png"
                     alt="Zafeguard Wallet Preview"
                     width={400}
                     height={250}
@@ -83,7 +83,7 @@ export function ProductsSection({ onOpenDownloadModal }: ProductsSectionProps) {
                     "Create and recover private keys with recovery phrases",
                     "Authorize transactions from Zafeguard Wallet",
                     "Distribute key shares across multiple devices for enhanced security",
-                    "Advanced security monitoring and suspicious activity alerts",
+                    "QR-code based and operates 100% offline",
                   ].map((feature, i) => (
                     <li key={i} className="flex items-start gap-3">
                       <CheckCircle2 className="w-5 h-5 text-[#FF3C00] flex-shrink-0 mt-0.5" />
@@ -91,9 +91,9 @@ export function ProductsSection({ onOpenDownloadModal }: ProductsSectionProps) {
                     </li>
                   ))}
                 </ul>
-                <div className="bg-[#121212] rounded-2xl p-6 mb-6 border border-[#2A2A2A]">
+                <div className="rounded-2xl p-6 mb-6 overflow-hidden">
                   <Image
-                    src="/images/vault-preview.png"
+                    src="/images/vault-app-preview.png"
                     alt="Zafeguard Vault Preview"
                     width={400}
                     height={250}
@@ -148,7 +148,7 @@ export function ProductsSection({ onOpenDownloadModal }: ProductsSectionProps) {
                   ))}
                 </ol>
               </div>
-              <div className="bg-[#121212] rounded-2xl p-6 border border-[#2A2A2A] parallax-element" data-speed="0.05">
+              <div className="bg-[#121212] rounded-2xl overflow-hidden border border-[#2A2A2A] parallax-element" data-speed="0.05">
                 <Image
                   src="/images/wallet-vault-flow.png"
                   alt="Wallet and Vault Flow"

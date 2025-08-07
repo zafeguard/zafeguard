@@ -48,11 +48,11 @@ export function EnterpriseSection({ onOpenContactModal }: EnterpriseSectionProps
 
             <div className="relative scroll-animate">
               <div
-                className="bg-[#121212] rounded-3xl p-8 shadow-lg border border-[#2A2A2A] parallax-element"
+                className="bg-[#121212] rounded-3xl shadow-lg border border-[#2A2A2A] parallax-element overflow-hidden"
                 data-speed="0.02"
               >
                 <Image
-                  src="/images/enterprise-dashboard.png"
+                  src="/images/enterprise-placeholder.png"
                   alt="Enterprise Dashboard"
                   width={500}
                   height={400}

@@ -29,7 +29,7 @@ export function ComparisonTableSection() {
                         height={32}
                         className="h-8 w-8"
                       />
-                      <div className="text-white font-bold h-full">ZAFEGUARD</div>
+                      <div className="text-white font-bold h-full">Zafeguard</div>
                     </div>
                   </th>
                   <th className="p-4 text-center text-gray-400 border-b border-[#2A2A2A]">
